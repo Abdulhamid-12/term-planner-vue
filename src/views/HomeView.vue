@@ -1,9 +1,9 @@
 <script setup lang="ts">
-// import TheWelcome from '../components/TheWelcome.vue'
+import WeeklySchedule from "../components/WeeklySchedule.vue";
 </script>
 
 <template>
   <main>
-    
+    <WeeklySchedule />
   </main>
 </template>
